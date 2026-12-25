@@ -1,0 +1,6 @@
+{
+  "name": "Book a Test Drive",
+  "description": "Talk to our voice agent to book your test drive in seconds.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

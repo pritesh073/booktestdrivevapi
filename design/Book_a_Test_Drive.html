@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Test Drive</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9538a7e871e028f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006591',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5F2FF',
+        'light-on-secondary-container': '#004666',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#89CEFF',
+        'dark-on-secondary': '#00344D',
+        'dark-secondary-container': '#004C6E',
+        'dark-on-secondary-container': '#C9E6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Spline Sans"', 'sans-serif'],
+        'headline': ['"Spline Sans"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <main class="min-h-screen w-full flex flex-col items-center justify-center px-page-margin py-section">
+    <section class="w-full max-w-lg flex flex-col items-center text-center gap-gutter-lg">
+
+      <!-- Prominent Phone / Calling Icon -->
+      <div class="w-20 h-20 rounded-xl bg-light-secondary-container text-light-primary flex items-center justify-center border border-light-outline-variant">
+        <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          <path d="M14.05 2a9 9 0 0 1 8 7.94"></path>
+          <path d="M14.05 6A5 5 0 0 1 18 10"></path>
+        </svg>
+      </div>
+
+      <!-- Heading & One-Line Description -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+          Book a Test Drive
+        </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          Talk to our voice agent to book your test drive in seconds.
+        </p>
+      </div>
+
+      <!-- Status Indicator -->
+      <!-- COMPONENT: badge-status -->
+      <span id="call-status-badge" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" aria-live="polite" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant transition-colors duration-surface-enter ease-surface-enter">
+        <span id="call-status-dot" class="w-2 h-2 rounded-full bg-light-outline" aria-hidden="true"></span>
+        <span id="call-status-text" class="font-label text-label-sm" data-design-text-token="label-sm">Idle</span>
+      </span>
+
+      <!-- Primary Call-to-Action Button -->
+      <div class="w-full flex flex-col items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/60">
+        <!-- COMPONENT: button-with-icon -->
+        <button id="call-toggle-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full sm:w-auto min-w-60 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
+          <span id="call-btn-icon" class="material-symbols-outlined text-label-lg" aria-hidden="true">call</span>
+          <span id="call-btn-label" class="font-label text-label-lg" data-design-text-token="label-lg">Call Now</span>
+        </button>
+
+        <!-- Microphone Permission / Error Alert -->
+        <!-- COMPONENT: alert-error -->
+        <div id="mic-error-alert" role="alert" data-component-id="alert-error" data-component-type="alert" data-component-variant="error" hidden class="w-full flex items-start gap-gutter-md p-gutter-md rounded-lg bg-light-error-container text-light-on-error-container border border-light-error/20 text-left">
+          <span class="material-symbols-outlined text-body-lg shrink-0" aria-hidden="true">mic_off</span>
+          <span id="mic-error-text" class="font-body text-body-md flex-1" data-design-text-token="body-md">
+            Microphone access was denied. Please allow microphone permissions in your browser settings and try again.
+          </span>
+          <button id="mic-error-dismiss" type="button" aria-label="Dismiss message" class="inline-flex items-center justify-center p-gutter-xs rounded-full text-light-on-error-container hover:bg-light-error/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-error cursor-pointer">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Call Summary & Confirmation -->
+        <div id="call-summary-card" role="region" aria-labelledby="call-summary-title" hidden class="w-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant text-left transition-opacity duration-surface-enter ease-surface-enter">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col">
+                <h2 id="call-summary-title" class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+                  Call Summary &amp; Confirmation
+                </h2>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+                  Book a Test Drive Voice Agent
+                </span>
+              </div>
+            </div>
+            <button id="call-summary-dismiss" type="button" aria-label="Dismiss call summary" class="inline-flex items-center justify-center p-gutter-xs rounded-full text-light-on-surface-variant hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary cursor-pointer">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <p id="call-summary-note" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Your voice session has ended. Any test drive details confirmed with the agent have been recorded.
+          </p>
+
+          <dl class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant/60">
+            <div class="flex flex-col gap-gutter-xs">
+              <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Status</dt>
+              <dd>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                  Confirmed
+                </span>
+              </dd>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Call Duration</dt>
+              <dd id="call-summary-duration" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">
+                0:00
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+    // =========================================================================
+    // VAPI CONFIGURATION — Update your public key and assistant ID here
+    // =========================================================================
+    const VAPI_CONFIG = {
+      publicKey: "65580799-44a7-4be3-b5e3-bf86ede40b4b",
+      assistantId: "cf62d2fd-ba60-4ece-99a0-3281f2a803ba",
+    };
+
+    (function () {
+      const statusBadge = document.getElementById("call-status-badge");
+      const statusDot = document.getElementById("call-status-dot");
+      const statusText = document.getElementById("call-status-text");
+      const callButton = document.getElementById("call-toggle-btn");
+      const callBtnIcon = document.getElementById("call-btn-icon");
+      const callBtnLabel = document.getElementById("call-btn-label");
+      const errorAlert = document.getElementById("mic-error-alert");
+      const errorText = document.getElementById("mic-error-text");
+      const errorDismiss = document.getElementById("mic-error-dismiss");
+      const summaryCard = document.getElementById("call-summary-card");
+      const summaryDuration = document.getElementById("call-summary-duration");
+      const summaryDismiss = document.getElementById("call-summary-dismiss");
+
+      let vapiClient = null;
+      let vapiModulePromise = null;
+      let callState = "idle"; // "idle" | "connecting" | "in-call" | "ended"
+      let callStartTime = null;
+
+      const STATUS_STYLES = {
+        idle: {
+          label: "Idle",
+          badgeClass: "inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant transition-colors duration-surface-enter ease-surface-enter",
+          dotClass: "w-2 h-2 rounded-full bg-light-outline",
+        },
+        connecting: {
+          label: "Connecting…",
+          badgeClass: "inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container transition-colors duration-surface-enter ease-surface-enter",
+          dotClass: "w-2 h-2 rounded-full bg-light-secondary animate-pulse",
+        },
+        "in-call": {
+          label: "In call",
+          badgeClass: "inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container transition-colors duration-surface-enter ease-surface-enter",
+          dotClass: "w-2 h-2 rounded-full bg-success animate-pulse",
+        },
+        ended: {
+          label: "Ended",
+          badgeClass: "inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant transition-colors duration-surface-enter ease-surface-enter",
+          dotClass: "w-2 h-2 rounded-full bg-light-outline",
+        },
+      };
+
+      const BUTTON_CLASSES = {
+        primary: "w-full sm:w-auto min-w-60 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed",
+        destructive: "w-full sm:w-auto min-w-60 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-lg bg-light-error text-light-on-error hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-error focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed",
+      };
+
+      function setCallState(nextState) {
+        callState = nextState;
+        const style = STATUS_STYLES[nextState] || STATUS_STYLES.idle;
+        statusBadge.className = style.badgeClass;
+        statusDot.className = style.dotClass;
+        statusText.textContent = style.label;
+
+        if (nextState === "connecting") {
+          callButton.disabled = true;
+          callButton.className = BUTTON_CLASSES.primary;
+          callBtnIcon.textContent = "call";
+          callBtnLabel.textContent = "Connecting…";
+        } else if (nextState === "in-call") {
+          callButton.disabled = false;
+          callButton.className = BUTTON_CLASSES.destructive;
+          callButton.setAttribute("data-component-variant", "destructive");
+          callBtnIcon.textContent = "call_end";
+          callBtnLabel.textContent = "End Call";
+        } else {
+          callButton.disabled = false;
+          callButton.className = BUTTON_CLASSES.primary;
+          callButton.setAttribute("data-component-variant", "with-icon");
+          callBtnIcon.textContent = "call";
+          callBtnLabel.textContent = "Call Now";
+        }
+      }
+
+      function formatDuration(ms) {
+        const totalSeconds = Math.max(0, Math.round(ms / 1000));
+        const minutes = Math.floor(totalSeconds / 60);
+        const seconds = totalSeconds % 60;
+        return minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+      }
+
+      function showCallSummary() {
+        const elapsed = callStartTime ? Date.now() - callStartTime : 0;
+        summaryDuration.textContent = formatDuration(elapsed);
+        summaryCard.hidden = false;
+        callStartTime = null;
+      }
+
+      function hideCallSummary() {
+        summaryCard.hidden = true;
+      }
+
+      function showError(message) {
+        errorText.textContent = message;
+        errorAlert.hidden = false;
+      }
+
+      function hideError() {
+        errorAlert.hidden = true;
+      }
+
+      function isMicrophonePermissionError(err) {
+        if (!err) return false;
+        const name = String(err.name || "").toLowerCase();
+        const type = String(err.type || "").toLowerCase();
+        const msg = String(err.message || err.error || "").toLowerCase();
+        return (
+          name.includes("notallowed") ||
+          name.includes("permission") ||
+          type.includes("notallowed") ||
+          type.includes("microphone-preflight") ||
+          msg.includes("permission") ||
+          msg.includes("not allowed") ||
+          msg.includes("denied") ||
+          msg.includes("microphone")
+        );
+      }
+
+      async function getVapiClient() {
+        if (vapiClient) return vapiClient;
+
+        if (!vapiModulePromise) {
+          vapiModulePromise = import("https://esm.sh/@vapi-ai/web");
+        }
+
+        const mod = await vapiModulePromise;
+        const VapiConstructor = mod.default || mod.Vapi || mod;
+        vapiClient = new VapiConstructor(VAPI_CONFIG.publicKey);
+
+        vapiClient.on("call-start", function () {
+          hideError();
+          hideCallSummary();
+          callStartTime = Date.now();
+          setCallState("in-call");
+        });
+
+        vapiClient.on("call-end", function () {
+          if (callState === "in-call" || callStartTime !== null) {
+            showCallSummary();
+          }
+          setCallState("ended");
+        });
+
+        vapiClient.on("call-start-failed", function (event) {
+          callStartTime = null;
+          if (isMicrophonePermissionError(event)) {
+            showError("Microphone access was denied. Please allow microphone permissions in your browser settings and try again.");
+          } else {
+            showError("We could not connect the call right now. Please try again.");
+          }
+          setCallState("idle");
+        });
+
+        vapiClient.on("error", function (err) {
+          callStartTime = null;
+          if (isMicrophonePermissionError(err)) {
+            showError("Microphone access was denied. Please allow microphone permissions in your browser settings and try again.");
+          } else if (callState === "connecting" || callState === "in-call") {
+            showError("Something interrupted the call. Please try again.");
+          }
+          setCallState("idle");
+        });
+
+        return vapiClient;
+      }
+
+      async function handleCallToggle() {
+        if (callState === "in-call") {
+          try {
+            if (vapiClient) {
+              vapiClient.stop();
+            }
+          } finally {
+            showCallSummary();
+            setCallState("ended");
+          }
+          return;
+        }
+
+        if (callState === "connecting") {
+          return;
+        }
+
+        hideError();
+        hideCallSummary();
+        setCallState("connecting");
+
+        try {
+          if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            stream.getTracks().forEach(function (track) {
+              track.stop();
+            });
+          }
+
+          const client = await getVapiClient();
+          await client.start(VAPI_CONFIG.assistantId);
+        } catch (err) {
+          callStartTime = null;
+          if (isMicrophonePermissionError(err)) {
+            showError("Microphone access was denied. Please allow microphone permissions in your browser settings and try again.");
+          } else {
+            showError("Unable to start the call. Please check your connection and try again.");
+          }
+          setCallState("idle");
+        }
+      }
+
+      callButton.addEventListener("click", handleCallToggle);
+      errorDismiss.addEventListener("click", hideError);
+      summaryDismiss.addEventListener("click", hideCallSummary);
+    })();
+  </script>
+
+
+</body></html>
